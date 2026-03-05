@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @media (max-width: 780px) {
     .header h1{
         font-size: 32px;
@@ -18,4 +19,26 @@
     .code-card {
         width: 100%;
     }
+=======
+@media (max-width: 780px) {
+    .header h1{
+        font-size: 32px;
+    }
+
+    .header .subtitle {
+        font-size: 16px;
+    }
+
+    .card-header {
+        font-size: 16px;
+    }
+
+    .code-grid {
+        flex-direction: column;
+    }
+
+    .code-card {
+        width: 100%;
+    }
+>>>>>>> 56564529e87f6b38b57d88075f59fbc24bf00101
 }
